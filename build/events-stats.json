@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-11-30T02:53:32Z",
+  "generatedAt": "2026-12-01T03:47:36Z",
   "restPosts": 300,
   "eventsWithDate": 297,
-  "upcoming": 12,
-  "included": 20,
+  "upcoming": 11,
+  "included": 19,
   "withImage": 2,
   "categories": {
-    "openDay": 1,
     "seminar": 3,
     "conference": 9,
     "culture": 2,
@@ -14,7 +13,7 @@
     "olympiad": 2,
     "education": 1
   },
-  "firstDate": "2026-11-15",
+  "firstDate": "2026-11-16",
   "lastDate": "2026-12-30",
-  "sizeKB": 83
+  "sizeKB": 78
 }
