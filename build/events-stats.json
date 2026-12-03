@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-02T04:05:58Z",
+  "generatedAt": "2026-12-03T04:27:13Z",
   "restPosts": 300,
   "eventsWithDate": 297,
-  "upcoming": 11,
-  "included": 19,
+  "upcoming": 10,
+  "included": 18,
   "withImage": 2,
   "categories": {
-    "seminar": 2,
     "conference": 9,
     "culture": 2,
     "olympiad": 2,
     "education": 2,
-    "other": 2
+    "other": 2,
+    "seminar": 1
   },
-  "firstDate": "2026-11-19",
+  "firstDate": "2026-11-20",
   "lastDate": "2026-12-30",
-  "sizeKB": 80
+  "sizeKB": 75
 }
