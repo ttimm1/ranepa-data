@@ -1,19 +1,18 @@
 {
-  "generatedAt": "2026-12-09T02:59:07Z",
+  "generatedAt": "2026-12-11T03:33:50Z",
   "restPosts": 300,
-  "eventsWithDate": 297,
-  "upcoming": 7,
-  "included": 15,
+  "eventsWithDate": 273,
+  "upcoming": 4,
+  "included": 12,
   "withImage": 1,
   "categories": {
-    "conference": 7,
-    "culture": 1,
     "olympiad": 2,
-    "education": 2,
-    "other": 2,
-    "seminar": 1
+    "education": 1,
+    "conference": 6,
+    "seminar": 1,
+    "other": 2
   },
-  "firstDate": "2026-11-27",
-  "lastDate": "2026-12-30",
-  "sizeKB": 64
+  "firstDate": "2026-12-01",
+  "lastDate": "2026-12-17",
+  "sizeKB": 50
 }
