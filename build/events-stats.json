@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-15T03:34:22Z",
+  "generatedAt": "2026-12-16T02:34:06Z",
   "restPosts": 300,
-  "eventsWithDate": 273,
-  "upcoming": 4,
-  "included": 12,
-  "withImage": 1,
+  "eventsWithDate": 297,
+  "upcoming": 6,
+  "included": 14,
+  "withImage": 2,
   "categories": {
-    "education": 2,
-    "conference": 6,
+    "olympiad": 2,
+    "conference": 8,
     "seminar": 1,
     "other": 2,
-    "olympiad": 1
+    "education": 1
   },
   "firstDate": "2026-12-01",
-  "lastDate": "2026-12-30",
-  "sizeKB": 50
+  "lastDate": "2027-01-27",
+  "sizeKB": 61
 }
